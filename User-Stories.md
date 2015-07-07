@@ -27,7 +27,7 @@
 ### I can view multiple running routes
 
 * Do I click tabs to view a specific running route or select from a drop down menu?
-* What running routes are available?
+* What running routes are available? Lake Eola, Urban Trail, Baldwin Park?
 * Can I compare routes on a single page or just view one route at a time?
 
 ### I can see a list of running groups/activities associated with a running route
