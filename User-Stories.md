@@ -1,5 +1,13 @@
 ## Orlando City Run - User Stories
 
+### I can see a main page with a header, tabs, and photos
+
+* What is featured in the header? A logo, a title, both?
+* What do the tabs look like? Text, icons, both?
+* What happens when I click a tab?
+* How are the photos displayed? Just a single photo centered on the page? A carousel?
+* What happens when I click a photo?
+
 ### I can see a map that features a single running route
 
 * Can I zoom in and out on the map?
