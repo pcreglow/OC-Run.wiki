@@ -43,14 +43,12 @@
 * Can I click on an event? What happens when I do?
 * Events provided by Active.com API? Meetup.com API?
 
-### I can see a list of running groups/activities associated with a running route
+### I can see a list of running groups associated with a running route
 
-* Does the list include links to a running group for more information?
+* Does the list include links to a running group?
 * Can I add my own running group or activity to the list?
 * Does the list include date and time of activities?
-* Active.com local events API?
-* Meetup.com API for local running groups and events?
-* Additional running group data hosted in Firebase?
+* Running group data hosted in Firebase? Meetup.com API?
 
 ### I can see Facebook, Instagram, and Twitter icons 
 
