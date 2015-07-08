@@ -1,6 +1,6 @@
 ## Orlando City Run - User Stories
 
-### I can see a main page with a header, tabs, and photos
+### I can see a main page with a header, tabs, and photo(s)
 
 * What is featured in the header? A logo, a title, both?
 * What do the tabs look like? Text, icons, both?
