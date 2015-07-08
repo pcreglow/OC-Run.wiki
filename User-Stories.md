@@ -37,11 +37,11 @@
 * Can I add new data list items? 
 * Data list items hosted in Firebase?
 
-### I can view multiple running routes
+### I can see a list of local running events
 
-* Do I click tabs to view a specific running route or select from a drop down menu?
-* What running routes are available? Lake Eola, Urban Trail, Baldwin Park? Others?
-* Can I compare routes on a single page or just view one route at a time?
+* How are the events organized? Are they specific to a route or just zip code?
+* Can I click on an event? What happens when I do?
+* Events provided by Active.com API? Meetup.com API?
 
 ### I can see a list of running groups/activities associated with a running route
 
