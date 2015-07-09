@@ -28,19 +28,19 @@
 
 **First Monday - July 6: Project Pitch**
 
-**First Wednesday - July 8: Planning**
+[**First Wednesday - July 8: Planning**](https://github.com/pcreglow/OC-Run/issues/1)
 
-**First Friday - July 10: Yak Shaving (0.0.0)**
+[**First Friday - July 10: Yak Shaving (0.0.0)**](https://github.com/pcreglow/OC-Run/milestones/Release%200.0.0--yak-shaving)
 
-**Second Monday - July 13: First Features**
+[**Second Monday - July 13: First Features**](https://github.com/pcreglow/OC-Run/milestones/First%20Features)
 
-**Second Wednesday - July 15: First Release (>0.1.0)**
+[**Second Wednesday - July 15: First Release (>0.1.0)**](https://github.com/pcreglow/OC-Run/milestones/First%20Release%20(%3E0.1.0))
 
-**Second Friday - July 17: Mostly MVP (1.0.0)**
+[**Second Friday - July 17: Mostly MVP (1.0.0)**](https://github.com/pcreglow/OC-Run/milestones/Minimum%20Viable%20Product%20(1.0.0))
 
-**FINAL Monday - July 20: Final Release (1.Y.0)**
+[**FINAL Monday - July 20: Final Release (1.Y.0)**](https://github.com/pcreglow/OC-Run/milestones/Final%20Release%20(1.Y.0))
 
-**FINAL Wednesday - July 22: Code Freeze (1.Y.Z)**
+[**FINAL Wednesday - July 22: Code Freeze (1.Y.Z)**](https://github.com/pcreglow/OC-Run/milestones/Code%20Freeze%20(1.Y.Z))
 
-**FINAL Friday - July 24: Project Presentation!**
+[**FINAL Friday - July 24: Project Presentation!**](https://github.com/pcreglow/OC-Run/milestones/Project%20Presentation%20)
 
