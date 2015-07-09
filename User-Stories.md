@@ -1,60 +1,46 @@
 ## Orlando City Run - User Stories
 
-### I can see a main page with a header, tabs, and photo(s)
+## MVP
 
-* What is featured in the header? A logo, a title, both?
-* What do the tabs look like? Text, icons, both?
-* What happens when I click a tab?
-* How are the photos displayed? Just a single photo centered on the page? A carousel?
-* What happens when I click a photo?
+**A runner can select a neighborhood so that they can view running routes in that neighborhood.**
 
-### I can see a map that features a single running route
+**A runner can select a route from a list of routes in a neighborhood so that they can view information about that route.**
 
-* Can I zoom in and out on the map?
-* Can I edit the running route or is it fixed?
-* Can I add landmarks or pins to the map?
-* Screenshot of USATF route with link to planner for scaffolding and MVP?
-* Google Maps API - HTML or JS version?
+**A runner can view a route map for a selected route.**
 
-### I can see a description of the running route
+**A runner can view a photo carousel for a selected route.**
 
-* What is the format for the description? Paragraph or bullet points?
-* Can I find route directions in the description?
-* What will be described? Scenery, environment?
+**A runner can read a description of a selected route.**
 
-### I can see photos of the running route
+**A runner can read data list items for a selected route so that they are aware of amenities, distance, and conditions.**
 
-* Can I scroll through the photos or do I have to select each one separately to view?
-* Photo provided by Google Maps API imagery feature?
-* Add photos via Bootstrap photo carousel?
+**A runner can submit comments about a selected route.**
 
-### I can see data list items for the running route
+## Stretch 
 
-* Categories: Conditions, activities, amenities?
-* Will categories be styled and identified by icons and title, or just title?
-* What data list items are included? How many per category?
-* Can I edit the data list items? 
-* Can I add new data list items? 
-* Data list items hosted in Firebase?
+**A runner can submit a form so that they can post information about a running group, event, or activity taking place in a neighborhood.**
 
-### I can see a list of local running events
+**A runner can submit a route recommendation.**
 
-* How are the events organized? Are they specific to a route or just zip code?
-* Can I click on an event? What happens when I do?
-* Events provided by Active.com API? Meetup.com API?
+**A runner can click a social media icon to "follow" and "like" Orlando City Run social media accounts.**
 
-### I can see a list of running groups associated with a running route
+## Milestones
 
-* Does the list include links to a running group?
-* Can I add my own running group or activity to the list?
-* Does the list include date and time of activities?
-* Running group data hosted in Firebase? Meetup.com API?
+**First Monday - July 6: Project Pitch**
 
-### I can see Facebook, Instagram, and Twitter icons 
+**First Wednesday - July 8: Planning**
 
-* Can I "like" and "follow" OC-Run social media accounts?
+**First Friday - July 10: Yak Shaving (0.0.0)**
 
+**Second Monday - July 13: First Features**
 
+**Second Wednesday - July 15: First Release (>0.1.0)**
 
+**Second Friday - July 17: Mostly MVP (1.0.0)**
 
+**FINAL Monday - July 20: Final Release (1.Y.0)**
+
+**FINAL Wednesday - July 22: Code Freeze (1.Y.Z)**
+
+**FINAL Friday - July 24: Project Presentation!**
 
